@@ -45,7 +45,7 @@ providers, described below.</p>
 <ul>
 <li><strong>RevenueCat</strong> — validating subscriptions and template pack purchases, restoring purchases. Data: an anonymous app user ID generated on your device, purchase receipts and history from the App Store / Google Play, device and app version. No name or email. (<a href="https://www.revenuecat.com/privacy">privacy policy</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — payments. Handled by Apple or Google under their own privacy policies (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>); we never see your payment details.</li>
-<li><strong>Google AdMob</strong> — optional rewarded ads (watch an ad to unlock one premium template, one watermark-free export or one extra caption). Data: advertising identifier (on iOS only if you allow tracking), IP address, device information, ad interactions. On iOS you are asked for permission right before your first rewarded ad; if you decline, you still get non-personalized ads.</li>
+<li><strong>Google AdMob</strong> — optional rewarded ads (watch an ad to unlock one premium template, one watermark-free export or one extra caption). Data: advertising identifier (on iOS only if you allow tracking), IP address, approximate location derived from the IP address, device information, ad interactions. On iOS you are asked for permission right before your first rewarded ad; if you decline, you still get non-personalized ads.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — crash and error reports so we can fix problems. Data: crash traces, device model, OS and app version, an installation identifier, and technical details of failed exports (no media, no text you typed).</li>
 </ul>
 <p>Provider privacy policies: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -54,7 +54,7 @@ providers, described below.</p>
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>What we do not do</h2>
-<p>We do not sell your personal data. We do not build profiles. We have no accounts, no contact lists, no location access, no analytics beyond the crash reports above.</p>
+<p>We do not sell your personal data. We do not build profiles. We have no accounts and no contact lists. The app never asks for your location, but Google AdMob may estimate an approximate location from your IP address to show ads. Apart from the crash reports above and what AdMob uses to measure ads and prevent fraud, there is no analytics.</p>
 
 <h2>Children</h2>
 <p>The app is not directed to children under 13.</p>
@@ -94,7 +94,7 @@ providers, described below.</p>
 <ul>
 <li><strong>RevenueCat</strong> — abonelik ve şablon paketi satın alımlarını doğrulama, geri yükleme. Veri: cihazınızda üretilen anonim kullanıcı kimliği, App Store / Google Play satın alma kayıtları, cihaz ve uygulama sürümü. Ad ya da e-posta yok. (<a href="https://www.revenuecat.com/privacy">gizlilik politikası</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — ödemeler. Apple ya da Google kendi gizlilik politikalarına göre işler (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>); ödeme bilgilerinizi hiç görmeyiz.</li>
-<li><strong>Google AdMob</strong> — isteğe bağlı ödüllü reklam (reklam izleyip bir premium şablon, filigransız bir dışa aktarma ya da ek bir altyazı kazanma). Veri: reklam kimliği (iOS'ta yalnızca izin verirseniz), IP adresi, cihaz bilgisi, reklam etkileşimleri. iOS'ta izin ilk ödüllü reklamdan hemen önce sorulur; reddederseniz kişiselleştirilmemiş reklam görürsünüz.</li>
+<li><strong>Google AdMob</strong> — isteğe bağlı ödüllü reklam (reklam izleyip bir premium şablon, filigransız bir dışa aktarma ya da ek bir altyazı kazanma). Veri: reklam kimliği (iOS'ta yalnızca izin verirseniz), IP adresi, IP adresinden türetilen yaklaşık konum, cihaz bilgisi, reklam etkileşimleri. iOS'ta izin ilk ödüllü reklamdan hemen önce sorulur; reddederseniz kişiselleştirilmemiş reklam görürsünüz.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — sorunları düzeltmek için çökme ve hata raporları. Veri: çökme kayıtları, cihaz modeli, işletim sistemi ve uygulama sürümü, kurulum kimliği, başarısız dışa aktarmaların teknik ayrıntıları (medya ya da yazdığınız metin yok).</li>
 </ul>
 <p>Sağlayıcı gizlilik politikaları: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -103,7 +103,7 @@ providers, described below.</p>
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>Yapmadıklarımız</h2>
-<p>Kişisel verilerinizi satmayız, profil çıkarmayız. Hesap, rehber erişimi, konum erişimi ve yukarıdaki çökme raporları dışında analiz yoktur.</p>
+<p>Kişisel verilerinizi satmayız, profil çıkarmayız. Hesabımız yoktur, rehberinize erişmeyiz. Uygulama konumunuzu hiç istemez; ancak Google AdMob, reklam göstermek için IP adresinizden yaklaşık bir konum tahmin edebilir. Yukarıdaki çökme raporları ile AdMob'un reklamları ölçmek ve sahteciliği önlemek için kullandıkları dışında analiz yoktur.</p>
 
 <h2>Çocuklar</h2>
 <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir.</p>
@@ -143,7 +143,7 @@ Kontakt: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <ul>
 <li><strong>RevenueCat</strong> — Validierung von Abonnements und Vorlagenpaket-Käufen, Wiederherstellung von Käufen. Daten: eine auf deinem Gerät erzeugte anonyme App-Nutzer-ID, Kaufbelege und -verlauf aus dem App Store / Google Play, Gerät und App-Version. Kein Name, keine E-Mail. (<a href="https://www.revenuecat.com/privacy">Datenschutzerklärung</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — Zahlungen. Abgewickelt von Apple oder Google nach deren eigenen Datenschutzrichtlinien (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>); wir sehen deine Zahlungsdaten niemals.</li>
-<li><strong>Google AdMob</strong> — optionale belohnte Werbung (Werbung ansehen, um eine Premium-Vorlage, einen Export ohne Wasserzeichen oder einen zusätzlichen Untertitel zu erhalten). Daten: Werbe-ID (auf iOS nur, wenn du Tracking erlaubst), IP-Adresse, Geräteinformationen, Werbeinteraktionen. Auf iOS wirst du direkt vor deiner ersten belohnten Werbung um Erlaubnis gebeten; wenn du ablehnst, erhältst du trotzdem nicht personalisierte Werbung.</li>
+<li><strong>Google AdMob</strong> — optionale belohnte Werbung (Werbung ansehen, um eine Premium-Vorlage, einen Export ohne Wasserzeichen oder einen zusätzlichen Untertitel zu erhalten). Daten: Werbe-ID (auf iOS nur, wenn du Tracking erlaubst), IP-Adresse, aus der IP-Adresse abgeleiteter ungefährer Standort, Geräteinformationen, Werbeinteraktionen. Auf iOS wirst du direkt vor deiner ersten belohnten Werbung um Erlaubnis gebeten; wenn du ablehnst, erhältst du trotzdem nicht personalisierte Werbung.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — Absturz- und Fehlerberichte, damit wir Probleme beheben können. Daten: Absturzprotokolle, Gerätemodell, Betriebssystem und App-Version, eine Installationskennung sowie technische Details fehlgeschlagener Exporte (keine Medien, keine Texte, die du eingegeben hast).</li>
 </ul>
 <p>Datenschutzrichtlinien der Anbieter: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -152,7 +152,7 @@ Kontakt: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>Was wir nicht tun</h2>
-<p>Wir verkaufen deine personenbezogenen Daten nicht. Wir erstellen keine Profile. Es gibt keine Konten, keinen Zugriff auf Kontakte, keinen Standortzugriff und keine Analysen außer den oben genannten Absturzberichten.</p>
+<p>Wir verkaufen deine personenbezogenen Daten nicht. Wir erstellen keine Profile. Es gibt keine Konten und keinen Zugriff auf Kontakte. Die App fragt deinen Standort nie ab; Google AdMob kann jedoch für die Auslieferung von Werbung aus deiner IP-Adresse einen ungefähren Standort ableiten. Außer den oben genannten Absturzberichten und dem, was AdMob zur Messung von Werbung und zur Betrugsvermeidung verwendet, gibt es keine Analysen.</p>
 
 <h2>Kinder</h2>
 <p>Die App richtet sich nicht an Kinder unter 13 Jahren.</p>
@@ -192,7 +192,7 @@ Contact : <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail
 <ul>
 <li><strong>RevenueCat</strong> — validation des abonnements et des achats de packs de modèles, restauration des achats. Données : un identifiant d'utilisateur d'application anonyme généré sur votre appareil, les reçus et l'historique d'achats de l'App Store / Google Play, l'appareil et la version de l'application. Ni nom ni e-mail. (<a href="https://www.revenuecat.com/privacy">politique de confidentialité</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — paiements. Traités par Apple ou Google selon leurs propres politiques de confidentialité (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>) ; nous ne voyons jamais vos données de paiement.</li>
-<li><strong>Google AdMob</strong> — publicités récompensées facultatives (regarder une pub pour débloquer un modèle premium, une exportation sans filigrane ou un sous-titre supplémentaire). Données : identifiant publicitaire (sur iOS uniquement si vous autorisez le suivi), adresse IP, informations sur l'appareil, interactions avec les annonces. Sur iOS, l'autorisation vous est demandée juste avant votre première publicité récompensée ; si vous refusez, vous recevez tout de même des annonces non personnalisées.</li>
+<li><strong>Google AdMob</strong> — publicités récompensées facultatives (regarder une pub pour débloquer un modèle premium, une exportation sans filigrane ou un sous-titre supplémentaire). Données : identifiant publicitaire (sur iOS uniquement si vous autorisez le suivi), adresse IP, localisation approximative dérivée de l'adresse IP, informations sur l'appareil, interactions avec les annonces. Sur iOS, l'autorisation vous est demandée juste avant votre première publicité récompensée ; si vous refusez, vous recevez tout de même des annonces non personnalisées.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — rapports de plantage et d'erreurs pour que nous puissions corriger les problèmes. Données : traces de plantage, modèle d'appareil, système d'exploitation et version de l'application, un identifiant d'installation, et détails techniques des exportations ayant échoué (aucun média, aucun texte que vous avez tapé).</li>
 </ul>
 <p>Politiques de confidentialité des prestataires : <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -201,7 +201,7 @@ Contact : <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>Ce que nous ne faisons pas</h2>
-<p>Nous ne vendons pas vos données personnelles. Nous ne créons pas de profils. Il n'y a ni compte, ni accès aux contacts, ni accès à la localisation, ni analyses autres que les rapports de plantage ci-dessus.</p>
+<p>Nous ne vendons pas vos données personnelles. Nous ne créons pas de profils. Il n'y a ni compte ni accès à vos contacts. L'application ne demande jamais votre localisation ; en revanche, Google AdMob peut déduire une localisation approximative de votre adresse IP pour diffuser des annonces. Hormis les rapports de plantage ci-dessus et ce qu'AdMob utilise pour mesurer les annonces et prévenir la fraude, il n'y a aucune analyse.</p>
 
 <h2>Enfants</h2>
 <p>L'application ne s'adresse pas aux enfants de moins de 13 ans.</p>
@@ -241,7 +241,7 @@ Contacto: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail
 <ul>
 <li><strong>RevenueCat</strong> — validación de suscripciones y compras de paquetes de plantillas, restauración de compras. Datos: un ID de usuario de la aplicación anónimo generado en tu dispositivo, los recibos y el historial de compras de App Store / Google Play, el dispositivo y la versión de la aplicación. Sin nombre ni correo electrónico. (<a href="https://www.revenuecat.com/privacy">política de privacidad</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — pagos. Gestionados por Apple o Google según sus propias políticas de privacidad (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>); nunca vemos tus datos de pago.</li>
-<li><strong>Google AdMob</strong> — anuncios recompensados opcionales (ver un anuncio para desbloquear una plantilla premium, una exportación sin marca de agua o un subtítulo adicional). Datos: identificador publicitario (en iOS solo si permites el seguimiento), dirección IP, información del dispositivo, interacciones con los anuncios. En iOS se te pide permiso justo antes de tu primer anuncio recompensado; si lo rechazas, sigues recibiendo anuncios no personalizados.</li>
+<li><strong>Google AdMob</strong> — anuncios recompensados opcionales (ver un anuncio para desbloquear una plantilla premium, una exportación sin marca de agua o un subtítulo adicional). Datos: identificador publicitario (en iOS solo si permites el seguimiento), dirección IP, ubicación aproximada derivada de la dirección IP, información del dispositivo, interacciones con los anuncios. En iOS se te pide permiso justo antes de tu primer anuncio recompensado; si lo rechazas, sigues recibiendo anuncios no personalizados.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — informes de fallos y errores para que podamos corregir los problemas. Datos: trazas de fallo, modelo del dispositivo, sistema operativo y versión de la aplicación, un identificador de instalación y detalles técnicos de las exportaciones fallidas (sin medios ni textos que hayas escrito).</li>
 </ul>
 <p>Políticas de privacidad de los proveedores: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -250,7 +250,7 @@ Contacto: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>Lo que no hacemos</h2>
-<p>No vendemos tus datos personales. No creamos perfiles. No hay cuentas, ni acceso a contactos, ni acceso a la ubicación, ni análisis aparte de los informes de fallos anteriores.</p>
+<p>No vendemos tus datos personales. No creamos perfiles. No hay cuentas ni acceso a tus contactos. La aplicación nunca pide tu ubicación; sin embargo, Google AdMob puede estimar una ubicación aproximada a partir de tu dirección IP para mostrar anuncios. Aparte de los informes de fallos anteriores y de lo que AdMob utiliza para medir anuncios y prevenir el fraude, no hay análisis.</p>
 
 <h2>Menores</h2>
 <p>La aplicación no está dirigida a menores de 13 años.</p>
@@ -290,7 +290,7 @@ Contato: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <ul>
 <li><strong>RevenueCat</strong> — validação de assinaturas e compras de pacotes de modelos, restauração de compras. Dados: um ID de usuário do app anônimo gerado no seu dispositivo, recibos e histórico de compras da App Store / Google Play, dispositivo e versão do app. Sem nome nem e-mail. (<a href="https://www.revenuecat.com/privacy">política de privacidade</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — pagamentos. Processados pela Apple ou pelo Google segundo as próprias políticas de privacidade deles (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>); nós nunca vemos seus dados de pagamento.</li>
-<li><strong>Google AdMob</strong> — anúncios recompensados opcionais (assistir a um anúncio para desbloquear um modelo premium, uma exportação sem marca d'água ou uma legenda extra). Dados: identificador de publicidade (no iOS somente se você permitir o rastreamento), endereço IP, informações do dispositivo, interações com anúncios. No iOS, a permissão é pedida logo antes do seu primeiro anúncio recompensado; se você recusar, você ainda recebe anúncios não personalizados.</li>
+<li><strong>Google AdMob</strong> — anúncios recompensados opcionais (assistir a um anúncio para desbloquear um modelo premium, uma exportação sem marca d'água ou uma legenda extra). Dados: identificador de publicidade (no iOS somente se você permitir o rastreamento), endereço IP, localização aproximada derivada do endereço IP, informações do dispositivo, interações com anúncios. No iOS, a permissão é pedida logo antes do seu primeiro anúncio recompensado; se você recusar, você ainda recebe anúncios não personalizados.</li>
 <li><strong>Firebase Crashlytics (Google)</strong> — relatórios de travamento e erro para que possamos corrigir os problemas. Dados: rastreamentos de travamento, modelo do dispositivo, sistema operacional e versão do app, um identificador de instalação e detalhes técnicos de exportações que falharam (sem mídia, sem textos que você digitou).</li>
 </ul>
 <p>Políticas de privacidade dos prestadores: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
@@ -299,7 +299,7 @@ Contato: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>O que não fazemos</h2>
-<p>Não vendemos seus dados pessoais. Não criamos perfis. Não há contas, nem acesso a contatos, nem acesso à localização, nem análises além dos relatórios de travamento acima.</p>
+<p>Não vendemos seus dados pessoais. Não criamos perfis. Não há contas nem acesso aos seus contatos. O app nunca pede a sua localização; no entanto, o Google AdMob pode estimar uma localização aproximada a partir do seu endereço IP para exibir anúncios. Além dos relatórios de travamento acima e do que o AdMob usa para medir anúncios e prevenir fraudes, não há análises.</p>
 
 <h2>Crianças</h2>
 <p>O app não é direcionado a crianças menores de 13 anos.</p>
@@ -338,13 +338,13 @@ Contato: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <ul>
 <li><strong>RevenueCat</strong> — サブスクリプションとテンプレートパック購入の検証、購入を復元。データ：端末で生成される匿名のアプリユーザーID、App Store / Google Play の購入レシートと履歴、端末とアプリのバージョン。氏名・メールアドレスなし。（<a href="https://www.revenuecat.com/privacy">プライバシーポリシー</a>）</li>
 <li><strong>Apple App Store / Google Play</strong> — 支払い。Apple または Google がそれぞれのプライバシーポリシーに基づいて処理します（<a href="https://www.apple.com/legal/privacy/">Apple</a>、<a href="https://policies.google.com/privacy">Google</a>）。お支払い情報が私たちに見えることはありません。</li>
-<li><strong>Google AdMob</strong> — 任意のリワード広告（広告を見ると、プレミアムテンプレート1つ、透かしなしの書き出し1回、または字幕1つの追加のいずれかを獲得）。データ：広告ID（iOSではトラッキングを許可した場合のみ）、IPアドレス、端末情報、広告とのやり取り。iOSでは最初のリワード広告の直前に許可を求めます。拒否してもパーソナライズされない広告は表示されます。</li>
+<li><strong>Google AdMob</strong> — 任意のリワード広告（広告を見ると、プレミアムテンプレート1つ、透かしなしの書き出し1回、または字幕1つの追加のいずれかを獲得）。データ：広告ID（iOSではトラッキングを許可した場合のみ）、IPアドレス、IPアドレスから推定されるおおよその位置情報、端末情報、広告とのやり取り。iOSでは最初のリワード広告の直前に許可を求めます。拒否してもパーソナライズされない広告は表示されます。</li>
 <li><strong>Firebase Crashlytics（Google）</strong> — 問題を修正するためのクラッシュ・エラーレポート。データ：クラッシュトレース、端末モデル、OSとアプリのバージョン、インストールID、書き出し失敗の技術的な詳細（メディアや入力したテキストは含まれません）。</li>
 </ul>
 <p>提供者のプライバシーポリシー：<a href="https://www.revenuecat.com/privacy">RevenueCat</a>、<a href="https://policies.google.com/privacy">Google（AdMob、Firebase）</a>、<a href="https://www.apple.com/legal/privacy/">Apple</a>、<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>。</p>
 
 <h2>しないこと</h2>
-<p>個人データを販売することはありません。プロファイルの作成も行いません。アカウント、連絡先へのアクセス、位置情報へのアクセス、上記のクラッシュレポート以外の分析はありません。</p>
+<p>個人データを販売することはありません。プロファイルの作成も行いません。アカウントはなく、連絡先へのアクセスもありません。本アプリが位置情報を求めることはありませんが、Google AdMobは広告を表示するためにIPアドレスからおおよその位置情報を推定することがあります。上記のクラッシュレポートと、AdMobが広告の計測や不正防止のために使用するもの以外に、分析はありません。</p>
 
 <h2>お子様</h2>
 <p>本アプリは13歳未満のお子様を対象としていません。</p>
@@ -384,13 +384,13 @@ Contato: <a href="mailto:kumpirlabs.support@gmail.com">kumpirlabs.support@gmail.
 <ul>
 <li><strong>RevenueCat</strong> — 구독 및 템플릿 팩 구매 확인, 구매 복원. 데이터: 기기에서 생성된 익명 앱 사용자 ID, App Store / Google Play 구매 영수증 및 기록, 기기 및 앱 버전. 이름이나 이메일 없음. (<a href="https://www.revenuecat.com/privacy">개인정보 처리방침</a>)</li>
 <li><strong>Apple App Store / Google Play</strong> — 결제. Apple 또는 Google이 각자의 개인정보 처리방침에 따라 처리합니다(<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>). 결제 정보는 당사가 절대 볼 수 없습니다.</li>
-<li><strong>Google AdMob</strong> — 선택적 보상형 광고(광고를 보고 프리미엄 템플릿 하나, 워터마크 없는 내보내기 한 번 또는 자막 한 개 추가 중 하나를 획득). 데이터: 광고 ID(iOS에서는 추적을 허용한 경우에만), IP 주소, 기기 정보, 광고 상호작용. iOS에서는 첫 보상형 광고 직전에 허가를 요청합니다. 거부해도 비개인화 광고는 표시됩니다.</li>
+<li><strong>Google AdMob</strong> — 선택적 보상형 광고(광고를 보고 프리미엄 템플릿 하나, 워터마크 없는 내보내기 한 번 또는 자막 한 개 추가 중 하나를 획득). 데이터: 광고 ID(iOS에서는 추적을 허용한 경우에만), IP 주소, IP 주소에서 추정된 대략적인 위치, 기기 정보, 광고 상호작용. iOS에서는 첫 보상형 광고 직전에 허가를 요청합니다. 거부해도 비개인화 광고는 표시됩니다.</li>
 <li><strong>Firebase Crashlytics(Google)</strong> — 문제 해결을 위한 크래시 및 오류 보고서. 데이터: 크래시 트레이스, 기기 모델, OS 및 앱 버전, 설치 ID, 실패한 내보내기의 기술적 세부 정보(미디어나 입력한 텍스트는 없음).</li>
 </ul>
 <p>제공업체 개인정보 처리방침: <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, <a href="https://policies.google.com/privacy">Google(AdMob, Firebase)</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
 <h2>하지 않는 것</h2>
-<p>개인정보를 판매하지 않습니다. 프로필을 만들지 않습니다. 계정, 연락처 접근, 위치 접근, 위 크래시 보고서 이외의 분석은 없습니다.</p>
+<p>개인정보를 판매하지 않습니다. 프로필을 만들지 않습니다. 계정도 없고 연락처 접근도 없습니다. 앱은 위치 정보를 요구하지 않지만, Google AdMob은 광고를 표시하기 위해 IP 주소에서 대략적인 위치를 추정할 수 있습니다. 위 크래시 보고서와 AdMob이 광고 측정 및 부정 방지를 위해 사용하는 것 외에는 분석이 없습니다.</p>
 
 <h2>어린이</h2>
 <p>앱은 13세 미만 어린이를 대상으로 하지 않습니다.</p>
